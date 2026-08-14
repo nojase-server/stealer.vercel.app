@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NojaseStealer — Мониторинг кластера</title>
+    <meta name="description" content="Мониторинг инфраструктуры">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="noise"></div>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <canvas id="particlesCanvas"></canvas>
+
+    <section class="section servers-section" id="servers">
+        <div class="container">
+
+            <div class="section-head reveal">
+                <p class="section-label"></p>
+
+                <h2 class="section-title">
+                    <span>Мониторинг серверов</span>
+                    <em>Nojase Stealer</em>
+                </h2>
+
+                <p class="section-sub">
+                    
+                </p>
+            </div>
+
+            <div class="servers-grid" id="serversGrid">
+                
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Toast -->
+    
+
+    <script src="i18n.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
